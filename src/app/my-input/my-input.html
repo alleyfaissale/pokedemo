@@ -1,0 +1,8 @@
+<input type="text" placeholder="Entrer du texte ici" [(ngModel)]="id">
+<p>Vous avez entré : {{ id }}</p>
+<input type="text" readonly value="{{ id }}">
+<br *ngFor="let i of [1, 2, 3]">
+
+<select name="" id="">
+    <option *ngFor="let pokemon of pokemons" [value]="pokemon.id">{{ pokemon.name }}</option>
+</select>
